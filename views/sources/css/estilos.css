@@ -309,6 +309,14 @@ MOVIL (XS revisamos en 320px)
 
 }
 
+/* Footer personalizado */
+#footer-custom a {
+  text-decoration: none !important;
+}
+
+#footer-custom h4 a { color: #28a745 !important; }     /* títulos */
+#footer-custom ul li a { color: #fff !important; }     /* enlaces */
+#footer-custom a:hover { color: #28a745 !important; }  /* hover */
 
 
 

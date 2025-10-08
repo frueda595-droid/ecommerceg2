@@ -1,4 +1,4 @@
-<div class="container-fluid bg-dark small">
+<div class="container-fluid bg-dark small" id="footer-custom">
 
   <div class="container py-5 text-light">
 
@@ -299,3 +299,5 @@
     <strong>Copyright &copy; 2014-2021 <a href="https://adminlte.io">AdminLTE.io</a>.</strong> All rights reserved.
 
   </footer>
+
+
