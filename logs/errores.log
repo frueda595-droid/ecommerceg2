@@ -1,0 +1,10 @@
+[09-Oct-2025 19:33:05 Europe/Berlin] PHP Warning:  include(partials/most-sean.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
+[09-Oct-2025 19:33:05 Europe/Berlin] PHP Warning:  include(): Failed opening 'partials/most-sean.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
+[09-Oct-2025 19:48:19 Europe/Berlin] PHP Warning:  include(partials/most-sean.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
+[09-Oct-2025 19:48:19 Europe/Berlin] PHP Warning:  include(): Failed opening 'partials/most-sean.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
+[09-Oct-2025 19:51:11 Europe/Berlin] PHP Warning:  include(partials/most-sean.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
+[09-Oct-2025 19:51:11 Europe/Berlin] PHP Warning:  include(): Failed opening 'partials/most-sean.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
+[09-Oct-2025 19:52:00 Europe/Berlin] PHP Warning:  include(partials/most-sean.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
+[09-Oct-2025 19:52:00 Europe/Berlin] PHP Warning:  include(): Failed opening 'partials/most-sean.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
+[09-Oct-2025 19:52:05 Europe/Berlin] PHP Warning:  include(partials/most-sean.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
+[09-Oct-2025 19:52:05 Europe/Berlin] PHP Warning:  include(): Failed opening 'partials/most-sean.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\ecommerceG2\views\pages\home\home.php on line 5
